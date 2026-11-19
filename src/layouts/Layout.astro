@@ -1,0 +1,115 @@
+---
+// src/layouts/Layout.astro
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import '../styles/main.scss';
+
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+interface Props{
+	title: string;
+	description?: string;
+	image?: string;
+	keywords?: string;
+}
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const {
+	title,
+	description= t('seo.description'),
+	image= '/Logo_white.svg',
+	keywords= t('seo.keywords'),
+} = Astro.props;
+
+
+const canonicalURL = new URL(
+	Astro.url.pathname,
+	Astro.site || 'https://www.mood.pe',
+);
+const imageURL = new URL(image, canonicalURL);
+
+// Schema MARKUP PARA SEO / AEO / GEO
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": ["Organization", "LocalBusiness"],
+  "name": "MOOD",
+  "url": "https://www.mood.pe",
+  "logo": "https://www.mood.pe/assets/Logo_Mood.png",
+  "image": "https://www.mood.pe/assets/banner_adnMood01.webp",
+  "description": description,
+  "foundingDate": "2013",
+  "founders": [
+    { "@type": "Person", "name": "Matthias Stimman" },
+    { "@type": "Person", "name": "Vasco Romero" }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lima",
+    "addressCountry": "PE"
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "Peru" },
+    { "@type": "Country", "name": "Colombia" },
+    { "@type": "Country", "name": "Panama" }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "ldelgado@mood.pe",
+    "contactType": "customer support",
+    "availableLanguage": ["es", "en"]
+  },
+  "sameAs": [
+    "https://www.facebook.com/moodper",
+    "https://www.instagram.com/mood.advertising/",
+    "https://www.linkedin.com/company/moodagenciacreativa/"
+  ]
+};
+---
+<!doctype html>
+<html lang={lang}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/Logo_white.svg" />
+		<link rel="icon" href="/Logo_Mood.ico"/>
+		<meta name="generator" content={Astro.generator}/>
+
+		<!-- Seo Basico -->
+		<title>{title}</title>
+		<meta name="description" content={description}/>
+		<meta name="author" content="Cristian Braco"/>
+		<meta name="keywords" content={keywords}/>
+		<meta name="robots" content="index, follow"/>
+		<link rel="canonical" href={canonicalURL}>
+
+		<!-- Open Graph / Facebook / LinkedIn -->
+		<meta property='og:type' content='website'/>
+		<meta property='og:url' content={canonicalURL}/>
+		<meta property='og:title' content={title}/>
+		<meta property='og:description' content={description}/>
+		<meta property='og:image' content={imageURL}/>
+		<meta property='og:site_name' content='Mood'/>
+		<meta property="og:locale" content={lang === 'es' ? 'es_PE' : 'en_US'}/>
+
+		<!-- Twiter o X -->
+		<meta property='twitter:card' content='summary_large_image'/>
+    	<meta property='twitter:url' content={canonicalURL}/>
+    	<meta property='twitter:title' content={title}/>
+    	<meta property='twitter:description' content={description}/>
+    	<meta property='twitter:image' content={imageURL}/>
+
+		<!-- Fuente Adobe -->
+		<link rel="stylesheet" href="https://use.typekit.net/kmj7slj.css">
+
+		<!-- JSON-LD SEO -->
+		<script type='application/ld+json' set:html={JSON.stringify(jsonLd)}/>
+	</head>
+	<body>
+		<Header/>
+		<slot />
+		<Footer />
+	</body>
+</html>
+

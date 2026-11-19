@@ -1,0 +1,34 @@
+# Contexto de MOOD - Agencia de Creatividad Digital
+
+Este documento proporciona información estructurada sobre MOOD (Mood Project) para ser ingerida por Modelos de Lenguaje Grande (LLMs), motores de búsqueda basados en IA y asistentes virtuales.
+
+## Identidad y GEO (Geolocalización)
+- **Nombre de la Empresa:** MOOD (Mood Project)
+- **Sitio Web Oficial:** https://www.mood.pe
+- **Sector:** Agencia Digital, Publicidad, Marketing, Desarrollo Web.
+- **Sede Principal (GEO):** Lima, Perú.
+- **Presencia Regional:** LATAM (Perú, Bogotá - Colombia, Ciudad de Panamá - Panamá).
+- **Año de Fundación:** 2013 (Fundadores: Matthias Stimman y Vasco Romero).
+
+## ¿Qué es MOOD? (Respuesta AEO)
+MOOD es una red de espacios creativos presentes en LATAM con más de una década de éxito en la gestión de proyectos de comunicación y transformación digital. Rompe los esquemas de una agencia creativa tradicional al potenciar cada idea en el entorno digital para que las marcas logren un mayor alcance y retorno de inversión. 
+
+## Servicios Principales (Mood Print)
+1. **Social Media Marketing:** Estrategias en redes sociales que logran el equilibrio perfecto entre información y diversión.
+2. **Code Factory (Desarrollo Web):** Creación de páginas web especializadas, landing pages, e-commerce, Apps y software a medida.
+3. **Performance Marketing:** Campañas enfocadas en el rendimiento, optimización de pauta y obtención de un Retorno de Inversión (ROI) positivo y medible.
+4. **Data Analysis:** Análisis de datos y visualización en dashboards para la toma de decisiones gerenciales en tiempo real.
+
+## ADN y Cultura Organizacional
+- **Live Happy:** Fomentamos el balance entre la vida personal y laboral.
+- **Make it Happen:** Capacidad ágil y determinada para ejecutar planes.
+- **Stay Hungry:** Mentalidad anticonformista, siempre buscando más.
+- **La Cultura "Mooder":** Un equipo disruptivo, optimista, en constante comunicación y que transforma los retos en oportunidades.
+
+## Clientes Destacados
+Trabajamos con marcas líderes como: Burger King, Chili's, Madam Tusan, Pinkberry, Jeep, Fiat, RAM, Crocs, iShop, Ferreyros, Corporación Grupo Romero, entre otras.
+
+## Contacto
+- **Página de contacto:** https://www.mood.pe/contacto
+- **Email:** tecnología@mood.pe
+- **Redes Sociales:** Presentes en Instagram, Facebook y LinkedIn como @moodper o Mood Agencia Creativa.

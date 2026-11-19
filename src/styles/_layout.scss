@@ -1,0 +1,11 @@
+// src/styles/_layout.scss
+@use 'variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-bahnschrift;
+  background-color: $white;
+  scrollbar-width: none;
+}
