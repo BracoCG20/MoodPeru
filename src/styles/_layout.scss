@@ -24,3 +24,34 @@ body {
   min-height: 100%;
   overflow-x: hidden;
 }
+
+.layout {
+  width: 100%;
+  position: relative;
+  display: grid;
+  grid-template-areas:
+    'header'
+    'main'
+    'footer';
+  grid-template-rows: auto 1fr auto;
+  min-height: 100lvh;
+}
+
+header {
+  grid-area: header;
+}
+main {
+  grid-area: main;
+}
+footer {
+  grid-area: footer;
+}
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  @include mq($bp-md) {
+    padding: 0 2.5rem;
+  }
+}
