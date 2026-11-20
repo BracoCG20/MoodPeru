@@ -1,10 +1,6 @@
 // src/i18n/ui.ts
-export const languages = {
-  es: 'Español',
-  en: 'English',
-};
-
 export const defaultLang = 'es';
+
 export const ui = {
   es: {
     // SEO
